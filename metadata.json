@@ -1,0 +1,6 @@
+{
+  "name": "SheetNote",
+  "description": "Offline notebook and Excel-like spreadsheet app with formulas, multi-sheet workbooks, and instant PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
